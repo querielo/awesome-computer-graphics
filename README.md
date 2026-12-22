@@ -65,6 +65,8 @@ If you're looking to dive deeper into computer graphics, these books are great r
 
 -   [The Book of Shaders by Patricio Gonzalez and Jen Lowe](https://thebookofshaders.com/). Patricio Gonzalez and Jen Lowe's site is focused on the practical teaching of GLSL fragment shaders. It's filled with editable code examples that demonstrate how shaders work, making it an excellent resource for those looking to get hands-on experience with shader programming.
 
+-   [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/?shader=storm-cloud). A WGSL viewer for a volumetric cloud renderer. Use *Jump to source* to see how the shader traces light through the cloud or draws a fork of lightning.
+
 -   [ScratchAPixel](https://www.scratchapixel.com/). Teaches image rendering from basic to advanced. It offers a wealth of information on various rendering techniques, making it an excellent resource for both beginners and experienced developers looking to improve their skills.
 
 -   [Learn OpenGL](https://learnopengl.com/). A comprehensive resource site that contains tutorials by topic, code examples, and even a PDF version of its contents. It's a great place to start for anyone looking to learn OpenGL 3.3 or higher, as it provides easy-to-follow instructions and practical examples.
